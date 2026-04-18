@@ -292,6 +292,20 @@
       <DependentUpon>202602280155542_InitialCreate.cs</DependentUpon>
     </EmbeddedResource>
   </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\_Aplicacao\_Aplicacao.csproj">
+      <Project>{116b6a13-2fd7-417f-8e67-801aa6efea28}</Project>
+      <Name>_Aplicacao</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\_Dominio\_Dominio.csproj">
+      <Project>{18c6af84-7ecb-4a05-99d0-0a48a0737f59}</Project>
+      <Name>_Dominio</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\_Integracao\_Integracao.csproj">
+      <Project>{76303afb-15a0-4b9d-904a-9d4f5c604d9c}</Project>
+      <Name>_Integracao</Name>
+    </ProjectReference>
+  </ItemGroup>
   <PropertyGroup>
     <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
     <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
