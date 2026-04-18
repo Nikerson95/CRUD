@@ -1,19 +1,11 @@
 <Solution>
-  <Project Path="../_Aplicacao/_Aplicacao.csproj" Id="116b6a13-2fd7-417f-8e67-801aa6efea28">
-    <BuildDependency Project="../_Dominio/_Dominio.csproj" />
-    <BuildDependency Project="../_Repositorio/_Repositorio.csproj" />
-  </Project>
-  <Project Path="../_Dominio/_Dominio.csproj" Id="18c6af84-7ecb-4a05-99d0-0a48a0737f59" />
-  <Project Path="../_Integracao/_Integracao.csproj" Id="76303afb-15a0-4b9d-904a-9d4f5c604d9c">
-    <BuildDependency Project="../_Aplicacao/_Aplicacao.csproj" />
-    <BuildDependency Project="../_Dominio/_Dominio.csproj" />
-  </Project>
-  <Project Path="../_Repositorio/_Repositorio.csproj" Id="9f6e0c52-33ae-43fc-9b5e-5524087cf56e">
-    <BuildDependency Project="../_Dominio/_Dominio.csproj" />
-  </Project>
   <Project Path="DbEstudo.csproj" Id="58b52a97-aed9-4cc6-89a5-206102092b27">
-    <BuildDependency Project="../_Aplicacao/_Aplicacao.csproj" />
-    <BuildDependency Project="../_Dominio/_Dominio.csproj" />
-    <BuildDependency Project="../_Integracao/_Integracao.csproj" />
+    <BuildDependency Project="_Aplicacao/_Aplicacao.csproj" />
+    <BuildDependency Project="_Dominio/_Dominio.csproj" />
+    <BuildDependency Project="_Integracao/_Integracao.csproj" />
   </Project>
+  <Project Path="_Aplicacao/_Aplicacao.csproj" Id="116b6a13-2fd7-417f-8e67-801aa6efea28" />
+  <Project Path="_Dominio/_Dominio.csproj" Id="18c6af84-7ecb-4a05-99d0-0a48a0737f59" />
+  <Project Path="_Integracao/_Integracao.csproj" Id="76303afb-15a0-4b9d-904a-9d4f5c604d9c" />
+  <Project Path="_Repositorio/_Repositorio.csproj" Id="9f6e0c52-33ae-43fc-9b5e-5524087cf56e" />
 </Solution>
